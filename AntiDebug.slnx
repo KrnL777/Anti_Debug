@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AntiDebug.vcxproj" Id="8922df43-1b42-4c1c-ad23-7ccad5f34807" />
+</Solution>
